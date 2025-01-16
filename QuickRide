@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rent electric scooters and bicycles in your city with QuickRide">
+    <title>QuickRide - Rent Electric Scooters and Bicycles</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 10px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+        .hero {
+            background-color: #f2f2f2;
+            padding: 50px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            color: #333;
+        }
+        .cta-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            border-radius: 5px;
+        }
+        .services-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service {
+            width: 30%;
+            margin: 20px;
+            text-align: left;
+        }
+        .service h3 {
+            font-size: 1.8rem;
+            color: #4CAF50;
+        }
+        .service-img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .step-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .step-list li {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        .testimonials {
+            background: #f9f9f9;
+        }
+        .testimonials h2 {
+            color: #333;
+        }
+        .testimonial {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px;
+        }
+        .testimonial p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+        }
+        .testimonial img {
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+        }
+        .faq-list {
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-list dt {
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin-top: 15px;
+        }
+        .faq-list dd {
+            margin-left: 20px;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .authors {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: #666;
+        }
+        .business-model {
+            background-color: #f4f4f4;
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 900px;
+            margin: 20px auto;
+            text-align: left;
+        }
+        .business-model h3 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#business-model">Business Model</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>QuickRide - Fast and Eco-Friendly City Transportation</h1>
+        <p>Rent electric scooters and bicycles through our app. Fast, convenient, and safe!</p>
+        <a href="#services" class="cta-btn">Learn More</a>
+    </section>
+
+    <!-- About Us -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>QuickRide is a platform for renting electric scooters and bicycles, designed to make urban transportation easier. We offer eco-friendly transportation with flexible rental options. Book a scooter or bicycle via our app and enjoy the freedom to move around the city!</p>
+        <img src="images/about-us.jpg" alt="Scooter and bicycle rental" class="service-img">
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services-list">
+            <div class="service">
+                <h3>Electric Scooters</h3>
+                <p>Our scooters are perfect for quick rides around the city. Lightweight, safe, and convenient.</p>
+                <img src="images/scooter.jpg" alt="Electric Scooter" class="service-img">
+            </div>
+            <div class="service">
+                <h3>Bicycles</h3>
+                <p>We provide bicycles for both leisure and commuting. Book easily through our app and enjoy the ride!</p>
+                <img src="images/bike.jpg" alt="Bicycle" class="service-img">
+            </div>
+            <div class="service">
+                <h3>Mobile App</h3>
+                <p>Manage your rental with our easy-to-use app — find transportation, pay, and start your journey right from your phone.</p>
+                <img src="images/app.jpg" alt="App" class="service-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Model -->
+    <section id="business-model">
+        <h3>Business Model</h3>
+        <p><strong>QuickRide</strong> operates on a multi-faceted business model designed to ensure scalability, sustainability, and customer satisfaction:</p>
+        <ul>
+            <li><strong>Rental Revenue:</strong> Users pay per minute or per hour for renting scooters and bicycles. Subscription plans are available for frequent users.</li>
+            <li><strong>Advertising:</strong> The QuickRide app includes advertising opportunities for local businesses targeting active, eco-conscious customers.</li>
+            <li><strong>Partnerships:</strong> Collaborations with cities and private companies to promote eco-friendly transportation and set up dedicated QuickRide stations.</li>
+            <li><strong>Maintenance Services:</strong> Offering maintenance services for scooters and bicycles to third parties, leveraging our in-house expertise.</li>
+        </ul>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <h2>Customer Testimonials</h2>
+        <div class="testimonial">
+            <img src="images/testimonial1.jpg" alt="Testimonial 1">
+            <p>"QuickRide is the best way to get around the city quickly! The scooters are super convenient, and the service works without a hitch."</p>
+            <p><strong>Ivan P.</strong> — Frequent user</p>
+        </div>
+        <div class="testimonial">
+            <img src="images/testimonial2.jpg" alt="Testimonial 2">
+            <p>"My friends and I rented bicycles for the weekend. The booking process through the app was incredibly simple!"</p>
+            <p><strong>Marina S.</strong> — Tourist</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2>FAQ</h2>
+        <dl class="faq-list">
+            <dt>How can I find the nearest scooter or bicycle?</dt>
+            <dd>Use the map in our app to find the nearest QuickRide station with available vehicles.</dd>
+
+            <dt>How is the rental payment processed?</dt>
+            <dd>You can pay through the app using your credit card or e-wallet.</dd>
+
+            <dt>What are the requirements for users?</dt>
+            <dd>You need to be 18 years old or older to rent a scooter or bicycle, and you must have the app installed on your phone.</dd>
+
+            <dt>Can I leave the scooter anywhere?</dt>
+            <dd>No, you must leave the vehicle at any QuickRide station.</dd>
+        </dl>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to reach out to us!</p>
+        <form action="#" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            
+            <button type="submit">Submit</button>
+        </form>
+        <img src="images/contact-us.jpg" alt="Contact us" class="service-img">
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 QuickRide | All Rights Reserved</p>
+        <div class="authors">Created by Aktay Miras and Kenzhebayev Arsen</div>
+    </footer>
+</body>
+</html>
